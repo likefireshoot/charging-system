@@ -58,6 +58,7 @@ import btMeterManage from "@/views/btMeterManage.vue";
 import btWriteTaskManage from "@/views/btWriteTaskManage.vue";
 import btReceiptManage from "@/views/btReceiptManage.vue";
 import btReadTaskManage from "@/views/btReadTaskManage.vue";
+import rechargeRecordReport from "@/components/report/rechargeRecordReport.vue";
 
 const routes = [
   { path: "/map-prototype", redirect: "/map" },
@@ -277,6 +278,11 @@ const routes = [
             path: "abnormalChargeReport",
             name: "abnormalChargeReport",
             component: abnormalChargeReport,
+          },
+          {
+            path: "rechargeRecordReport",
+            name: "rechargeRecordReport",
+            component: rechargeRecordReport,
           },
         ],
       },
