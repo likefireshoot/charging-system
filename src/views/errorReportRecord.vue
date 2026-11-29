@@ -102,6 +102,9 @@
                 <el-button type="success" size="middle" :loading="usageConfigSaving" @click="saveUsageConfig">保存</el-button>
                 <el-button size="middle" :disabled="usageConfigSaving" @click="cancelUsageConfigEdit">取消</el-button>
               </template>
+              <span style="margin-left: 10px; color: #e04545">
+                （本页面所有抄表数据都已被拦截，要放弃拦截，请点击有效）
+              </span>
               <!--            <span class="config-status">{{ savedUsageConfig && savedUsageConfig.id != null ? '最大日均值大于分界值用企业倍数，否则用家庭倍数。' : '当前使用默认配置：分界值2吨/日，家庭5倍，企业2倍。' }}</span>-->
             </template>
           </div>
@@ -1219,7 +1222,7 @@ export default {
 
 .usage-config { display: flex; align-items: center; flex-wrap: wrap; gap: 15px; flex-shrink: 0; min-height: 36px; }
 .config-item { display: flex; align-items: center; gap: 6px; color: #5a5a5a; font-size: 18px; }
-.config-item .el-input { width: 80px; }
+.config-item .el-input { width: 55px; }
 .config-status { font-size: 18px; color: #757575; }
 .config-error { font-size: 18px; color: #e04545; }
 

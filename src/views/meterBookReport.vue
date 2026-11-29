@@ -81,6 +81,12 @@
           :row-style="{ height: '45px' }"
           v-loading="isLoading"
         >
+          <!-- 新增空状态插槽 -->
+          <template #empty>
+            <div v-if="hasSearched">暂无数据</div>
+            <div v-else>请选择区域和表册，然后点击“搜索”查看</div>
+          </template>
+
           <el-table-column label="序号" min-width="70" align="center" fixed="left" #default="scope">
             {{ scope.$index + 1 + (params.pageNo - 1) * params.pageSize }}
           </el-table-column>
@@ -136,6 +142,7 @@ export default {
       codeBookList:[],
       allCodeBookList:[],
       currentCodeBookName: '',
+      hasSearched: false, // 新增：是否已经执行过有效搜索
     };
   },
   mounted() {
@@ -282,6 +289,7 @@ export default {
       } else {
         this.params.companyId = this.companyId;
       }
+      this.hasSearched = true; // 标记，已经发起有效搜索
       this.fetchReport();
     },
     clear() {
@@ -298,6 +306,7 @@ export default {
       }
       this.allCodeBookList = [];
       this.codeBookList = [];
+      this.hasSearched = false; // 清空筛选条件后回到未发起有效搜索状态
     },
     async handleExport() {
       if (!this.params.companyId || !this.params.region || !this.params.codeBook || !this.params.queryYear) {
