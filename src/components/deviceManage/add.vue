@@ -146,7 +146,7 @@ export default {
         this.addData.masterKey = "无";
         this.addData.productId = "无";
         this.addData.deviceId = "无";
-      } else if (/^00\d{10}$/.test(code)) {
+      } else if (/^00\d{10}$/.test(code) || /^26\d{10}$/.test(code)) {
         this.addData.meterVendor = "千宝通";
         this.addData.imei = code + "_对接方式接入无需imei";
         this.addData.masterKey = "无";
