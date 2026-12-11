@@ -59,6 +59,7 @@ import btWriteTaskManage from "@/views/btWriteTaskManage.vue";
 import btReceiptManage from "@/views/btReceiptManage.vue";
 import btReadTaskManage from "@/views/btReadTaskManage.vue";
 import rechargeRecordReport from "@/components/report/rechargeRecordReport.vue";
+import userWaterReport from "@/components/report/userWaterReport.vue";
 
 const routes = [
   { path: "/map-prototype", redirect: "/map" },
@@ -283,6 +284,11 @@ const routes = [
             path: "rechargeRecordReport",
             name: "rechargeRecordReport",
             component: rechargeRecordReport,
+          },
+          {
+            path: "userWaterReport",
+            name: "userWaterReport",
+            component: userWaterReport,
           },
         ],
       },

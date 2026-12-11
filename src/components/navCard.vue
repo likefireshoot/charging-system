@@ -305,6 +305,7 @@ function buildMenu(userData) {
         { id: 141, name: "区域实收报表", permissionId: 115, icon: require("@/assets/menu/icon15.png"), icon2: require("@/assets/menu/icon16.png"), path: "/meterReading/twoFeeMonthlyRegionReport" },
         { id: 137, name: "月汇总报表", permissionId:99, icon: require("@/assets/menu/icon11.png"), icon2: require("@/assets/menu/icon12.png"), path: "/report/monthSummaryReport"},
         { id: 138, name: "用户充值报表", permissionId: 11, icon: require("@/assets/menu/icon5.png"), icon2: require("@/assets/menu/icon6.png"), path: "/report/rechargeRecordReport"},
+        { id: 139, name: "用户用水报表", icon: require("@/assets/menu/icon17.png"), icon2: require("@/assets/menu/icon18.png"), path: "/report/userWaterReport"},
         { id: 490, name: "收费明细表", icon: require("@/assets/menu/icon5.png"), icon2: require("@/assets/menu/icon6.png"), path: "/report/rechargeDetailReport" },
         // 下线：扣费明细表（不要随便删除，随时可能启用）
         // { id: 491, name: "扣费明细表", icon: require("@/assets/menu/icon5.png"), icon2: require("@/assets/menu/icon6.png"), path: "/report/billDetailReport" },
