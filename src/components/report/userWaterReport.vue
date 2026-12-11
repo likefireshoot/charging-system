@@ -96,7 +96,7 @@
           <el-table-column prop="month10" label="10月" align="center" min-width="80"/>
           <el-table-column prop="month11" label="11月" align="center" min-width="80"/>
           <el-table-column prop="month12" label="12月" align="center" min-width="80"/>
-          <el-table-column prop="yearTotal" label="总计" align="center" min-width="80"/>
+          <el-table-column prop="yearTotal" label="总计" align="center" min-width="100"/>
         </el-table>
       </div>
       <div class="page-box">
