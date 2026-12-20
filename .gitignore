@@ -27,3 +27,5 @@ pnpm-debug.log*
 
 # Large local map archives are transferred separately from Git history.
 /map-assets/地图数据/*.pmtiles
+
+/myself-labor-market
